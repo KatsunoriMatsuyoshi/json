@@ -66,9 +66,9 @@
   "title": "レディーススーツに合うインナーはどれ？種類や選び方・季節別コーデを紹介",
   "category": "ビジネス レディース",
   "category_code": "business_ladies",
-  "date": "2023.09.29",
+  "date": "2026.10.28",
   "article_path": "/column/business_ladies/ladies-suit-innerwear.php",
-  "thumb": "/column/assets_c/2023/09/ladies-suit-innerwear01-thumb-1000x666-87773.jpeg",
+  "thumb": "/column/assets_c/2026/10/ladies-suit-innerwear01-thumb-1000x666-87773.jpeg",
   "main_img": "/column/img/ladies-suit-innerwear01.jpeg"
  },
  "mens-suit-stylish": {
@@ -129,9 +129,9 @@
   "title": "ボタンダウンシャツとは？着用マナーやシーン、選び方、おすすめコーデまで解説",
   "category": "ビジネス メンズ",
   "category_code": "business_mens",
-  "date": "2023.10.03",
+  "date": "2026.10.28",
   "article_path": "/column/business_mens/mens-buttondown.php",
-  "thumb": "/column/assets_c/2023/10/mens-buttondown01-thumb-1000x666-87778.webp",
+  "thumb": "/column/assets_c/2026/10/mens-buttondown01-thumb-1000x666-87778.webp",
   "main_img": "/column/img/mens-buttondown01.webp"
  },
  "ladies-blouse": {
@@ -333,13 +333,13 @@
   "main_img": "/column/img/mens-officecasual-spring_01.jpg"
  },
  "mens-suit-casual": {
-  "title": "メンズのカジュアルスーツとは？シーンに合わせた選び方&おしゃれな着こなしをご紹介",
+  "title": "メンズのカジュアルスーツとは？シーンに合わせた選び方&おしゃれな着こなしを紹介",
   "category": "ビジネス メンズ",
   "category_code": "business_mens",
   "date": "2024.02.29",
   "article_path": "/column/business_mens/mens-suit-casual.php",
-  "thumb": "/column/assets_c/2024/02/mens-suit-casual_01-thumb-1000x666-59144.jpg",
-  "main_img": "/column/img/mens-suit-casual_01.jpg"
+  "thumb": "/column/assets_c/2024/02/mens-suit-casual01-thumb-1000x666-89005.jpeg",
+  "main_img": "/column/img/mens-suit-casual01.jpeg"
  },
  "mens-jacket-tailored": {
   "title": "テーラードジャケットとは？基本の選び方と好印象×大人のおすすめスタイルをご紹介",
@@ -2514,7 +2514,7 @@
   "title": "ボタンダウンシャツにネクタイはあり？着用マナーやおすすめコーデを紹介",
   "category": "ビジネス メンズ",
   "category_code": "business_mens",
-  "date": "2026.10.20",
+  "date": "2026.10.28",
   "article_path": "/column/business_mens/button-down-with-tie.php",
   "thumb": "/column/assets_c/2026/10/button-down-with-tie01-thumb-1000x666-87751.jpeg",
   "main_img": "/column/img/button-down-with-tie01.jpeg"
@@ -2523,7 +2523,7 @@
   "title": "【50代女性向け】素敵なセレモニースーツの選び方とは？卒業式・入学式コーデも紹介",
   "category": "フォーマル",
   "category_code": "formal",
-  "date": "2026.10.20",
+  "date": "2026.10.28",
   "article_path": "/column/formal/ceremony-suit-50s.php",
   "thumb": "/column/assets_c/2026/10/ceremony-suit-50s01-thumb-1000x666-87761.jpeg",
   "main_img": "/column/img/ceremony-suit-50s01.jpeg"
@@ -2532,9 +2532,45 @@
   "title": "トラウザーとは？スラックスとの違いやおすすめの着こなしを解説",
   "category": "その他",
   "category_code": "etc",
-  "date": "2026.10.20",
+  "date": "2026.10.28",
   "article_path": "/column/etc/about-trousers.php",
   "thumb": "/column/assets_c/2026/10/about-trousers01-thumb-1000x666-87744.jpeg",
   "main_img": "/column/img/about-trousers01.jpeg"
+ },
+ "about-glen-check": {
+  "title": "グレンチェックとは？印象やスーツの選び方・おすすめコーデを紹介",
+  "category": "その他",
+  "category_code": "etc",
+  "date": "2026.11.26",
+  "article_path": "/column/etc/about-glen-check.php",
+  "thumb": "/column/assets_c/2026/11/about-glen-check01-thumb-1000x666-89023.jpg",
+  "main_img": "/column/img/about-glen-check01.jpg"
+ },
+ "ladies-suit-belt": {
+  "title": "レディーススーツにベルトは必要？選び方から調整方法まで解説",
+  "category": "ビジネス レディース",
+  "category_code": "business_ladies",
+  "date": "2026.11.26",
+  "article_path": "/column/business_ladies/ladies-suit-belt.php",
+  "thumb": "/column/assets_c/2026/11/ladies-suit-belt01-thumb-1000x666-88976.jpg",
+  "main_img": "/column/img/ladies-suit-belt01.jpg"
+ },
+ "black-suit-tie": {
+  "title": "黒スーツに合うネクタイの色は？黒×黒がNGの理由とシーン別の選び方を紹介",
+  "category": "ビジネス メンズ",
+  "category_code": "business_mens",
+  "date": "2026.11.26",
+  "article_path": "/column/business_mens/black-suit-tie.php",
+  "thumb": "/column/assets_c/2026/11/black-suit-tie01-thumb-1000x666-89014.jpg",
+  "main_img": "/column/img/black-suit-tie01.jpg"
+ },
+ "navy-color-guide": {
+  "title": "ネイビーはどんな色？印象や黒・紺との違い・おすすめスーツコーデを紹介",
+  "category": "その他",
+  "category_code": "etc",
+  "date": "2026.11.26",
+  "article_path": "/column/etc/navy-color-guide.php",
+  "thumb": "/column/assets_c/2026/11/navy-color-guide01-thumb-1000x666-88989.jpeg",
+  "main_img": "/column/img/navy-color-guide01.jpeg"
  }
 }
